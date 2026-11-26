@@ -1,0 +1,2028 @@
+{
+  "collection": "Sepan Cuantos…",
+  "publisher": "Editorial Porrúa",
+  "publisher_full": "Editorial Porrúa, S. A. — Librería de Porrúa Hermanos y Cía.",
+  "country": "México",
+  "range": {
+    "from": 1,
+    "to": 250,
+    "count": 250
+  },
+  "description": "The first 250 books of the collection \"Sepan Cuantos\" of Porrúa Editorial, with number, title, author and source note for every number from 1 to 250.",
+  "notes": {
+    "completeness": "Every number from 1 to 250 is accounted for — none is missing in the primary source.",
+    "split_number": "13A–B — Platón, Diálogos (2 tomos); a single-volume Diálogos (SC013) is also listed in the same 2012 list. No other A/B split was found in 1–250.",
+    "flagged": "39 entries are flagged: they carry a disagreement, an expanded/full title, an attribution caveat, or contents that could not be verified.",
+    "sin_autor": "Numbers listed as 'Sin autor' by Porrúa in the primary source: 18, 27, 34, 36, 43, 48, 51, 54, 81, 85, 131, 136, 137, 163. Authorship of Nos. 81 and 137 remains unverified in the sources checked.",
+    "covers": "The previous page version included covers redrawn in Porrúa's original two-part design for each number (not photographs). Verified photographs of printed copies were found only for Nos. 6, 116 and 186, plus Porrúa's own graphic showing No. 8."
+  },
+  "primary_source": {
+    "name": "Lista de Precios: Colección Sepan Cuantos",
+    "publisher": "Librería de Porrúa Hermanos y Cía.",
+    "date": "2012-05-18",
+    "url": "https://es.scribd.com/document/732266555/Lista-de-la-Coleccion-Sepan-Cuantos-de-Porrua"
+  },
+  "sources_note": "Backbone is Porrúa's own 18 May 2012 price list, read in full for nos. 1–250, spot-checked against the Enciclopedia de la Literatura en México (ELEM), porrua.mx, CiNii Books and university library MARC catalogues. Confidence is high for short title and author per number, medium for expanded contents of multi-work volumes (flagged in notes).",
+  "books": [
+    {
+      "number": 1,
+      "code": "SC001",
+      "title": "El periquillo sarniento",
+      "author": "José Joaquín Fernández de Lizardi",
+      "note": "Scribd SC001. ELEM: Porrúa (Sepan Cuantos…; 1), 1959. First book of the collection, 2 July 1959 (Libelli).",
+      "flagged": false
+    },
+    {
+      "number": 2,
+      "code": "SC002",
+      "title": "La Ilíada",
+      "author": "Homero",
+      "note": "Scribd SC002. ELEM: no. 2, 1959.",
+      "flagged": false
+    },
+    {
+      "number": 3,
+      "code": "SC003",
+      "title": "Los bandidos de Río Frío",
+      "author": "Manuel Payno",
+      "note": "Scribd SC003.",
+      "flagged": false
+    },
+    {
+      "number": 4,
+      "code": "SC004",
+      "title": "La Odisea",
+      "author": "Homero",
+      "note": "Scribd SC004. ELEM: no. 4, 1960.",
+      "flagged": false
+    },
+    {
+      "number": 5,
+      "code": "SC005",
+      "title": "Historia verdadera de la conquista de la Nueva España",
+      "author": "Bernal Díaz del Castillo",
+      "note": "Scribd SC005.",
+      "flagged": false
+    },
+    {
+      "number": 6,
+      "code": "SC006",
+      "title": "El ingenioso hidalgo don Quijote de la Mancha",
+      "author": "Miguel de Cervantes Saavedra",
+      "note": "Scribd SC006. ELEM: no. 6, 1960.",
+      "flagged": false
+    },
+    {
+      "number": 7,
+      "code": "SC007",
+      "title": "Cartas de relación",
+      "author": "Hernán Cortés",
+      "note": "Scribd SC007.",
+      "flagged": false
+    },
+    {
+      "number": 8,
+      "code": "SC008",
+      "title": "Ocho siglos de poesía en lengua castellana",
+      "author": "Francisco Montes de Oca (sel.)",
+      "note": "Scribd SC008. ELEM image title: “Ocho siglos de poesía”.",
+      "flagged": false
+    },
+    {
+      "number": 9,
+      "code": "SC009",
+      "title": "Novelas ejemplares",
+      "author": "Miguel de Cervantes Saavedra",
+      "note": "Scribd SC009.",
+      "flagged": false
+    },
+    {
+      "number": 10,
+      "code": "SC010",
+      "title": "Cuatro comedias",
+      "author": "Juan Ruiz de Alarcón",
+      "note": "Scribd SC010.",
+      "flagged": false
+    },
+    {
+      "number": 11,
+      "code": "SC011",
+      "title": "Las siete tragedias",
+      "author": "Esquilo",
+      "note": "Scribd SC011.",
+      "flagged": false
+    },
+    {
+      "number": 12,
+      "code": "SC012",
+      "title": "Fuente Ovejuna",
+      "author": "Félix Lope de Vega Carpio",
+      "note": "Scribd SC012.",
+      "flagged": false
+    },
+    {
+      "number": 13,
+      "code": "SC013",
+      "title": "Diálogos (2 tomos) — 13A–B",
+      "author": "Platón",
+      "note": "Scribd SC013A-B. A single-volume Diálogos (SC013) is also listed in the 2012 list; the 2-volume set is the 13A–B split.",
+      "flagged": true
+    },
+    {
+      "number": 14,
+      "code": "SC014",
+      "title": "Las siete tragedias",
+      "author": "Sófocles",
+      "note": "Scribd SC014.",
+      "flagged": false
+    },
+    {
+      "number": 15,
+      "code": "SC015",
+      "title": "La Divina Comedia",
+      "author": "Dante Alighieri",
+      "note": "Scribd SC015. ELEM: no. 15, 1962.",
+      "flagged": false
+    },
+    {
+      "number": 16,
+      "code": "SC016",
+      "title": "Fábulas",
+      "author": "Varios autores",
+      "note": "Scribd SC016, “VARIOS AUTORES”.",
+      "flagged": false
+    },
+    {
+      "number": 17,
+      "code": "SC017",
+      "title": "Rimas, leyendas y narraciones",
+      "author": "Gustavo Adolfo Bécquer",
+      "note": "Scribd SC017.",
+      "flagged": false
+    },
+    {
+      "number": 18,
+      "code": "SC018",
+      "title": "Mil y un sonetos mexicanos",
+      "author": "Sin autor (sel. Salvador Novo)",
+      "note": "Scribd SC018 “SIN AUTOR”. ELEM: selección y notas preliminares de Salvador Novo, no. 18, 1963.",
+      "flagged": true
+    },
+    {
+      "number": 19,
+      "code": "SC019",
+      "title": "Cuentos y cuaresmas del Duque Job",
+      "author": "Manuel Gutiérrez Nájera",
+      "note": "Scribd SC019. Catalogues/ELEM: “Cuentos y cuaresmas del Duque Job”.",
+      "flagged": false
+    },
+    {
+      "number": 20,
+      "code": "SC020",
+      "title": "Comentarios de la Guerra de las Galias y Guerra Civil",
+      "author": "Julio César (Cayo Julio César)",
+      "note": "Scribd SC020. ELEM: no. 20, 1963.",
+      "flagged": false
+    },
+    {
+      "number": 21,
+      "code": "SC021",
+      "title": "Fausto y Werther",
+      "author": "Johann Wolfgang von Goethe",
+      "note": "Scribd SC021.",
+      "flagged": false
+    },
+    {
+      "number": 22,
+      "code": "SC022",
+      "title": "Panorama literario de los pueblos nahuas",
+      "author": "Ángel María Garibay Kintana",
+      "note": "Scribd SC022.",
+      "flagged": false
+    },
+    {
+      "number": 23,
+      "code": "SC023",
+      "title": "Joyas de la amistad engarzadas en una antología",
+      "author": "Salvador Novo",
+      "note": "Scribd SC023.",
+      "flagged": false
+    },
+    {
+      "number": 24,
+      "code": "SC024",
+      "title": "Las diecinueve tragedias",
+      "author": "Eurípides",
+      "note": "Scribd SC024.",
+      "flagged": false
+    },
+    {
+      "number": 25,
+      "code": "SC025",
+      "title": "México en 1554 y Túmulo imperial",
+      "author": "Francisco Cervantes de Salazar",
+      "note": "Scribd SC025.",
+      "flagged": false
+    },
+    {
+      "number": 26,
+      "code": "SC026",
+      "title": "Vidas paralelas",
+      "author": "Plutarco",
+      "note": "Scribd SC026.",
+      "flagged": false
+    },
+    {
+      "number": 27,
+      "code": "SC027",
+      "title": "Voces de Oriente: antología de textos literarios del Cercano Oriente",
+      "author": "Ángel María Garibay (trad., introd. y notas)",
+      "note": "Scribd SC027 says “SIN AUTOR” — not followed for authorship. ELEM: trad./introd./notas de Ángel María Garibay, no. 27, 1963; Guanajuato Koha: no. 27.",
+      "flagged": true
+    },
+    {
+      "number": 28,
+      "code": "SC028",
+      "title": "El conde Lucanor",
+      "author": "Juan Manuel, Infante de Castilla (Don Juan Manuel)",
+      "note": "Scribd SC028.",
+      "flagged": false
+    },
+    {
+      "number": 29,
+      "code": "SC029",
+      "title": "Historia antigua de México",
+      "author": "Francisco Javier Clavijero",
+      "note": "Scribd SC029.",
+      "flagged": false
+    },
+    {
+      "number": 30,
+      "code": "SC030",
+      "title": "Imitación de Cristo",
+      "author": "Tomás de Kempis",
+      "note": "Scribd SC030.",
+      "flagged": false
+    },
+    {
+      "number": 31,
+      "code": "SC031",
+      "title": "Mitología griega",
+      "author": "Ángel María Garibay Kintana",
+      "note": "Scribd SC031. ELEM fuller title: “Mitología griega, dioses y héroes”.",
+      "flagged": false
+    },
+    {
+      "number": 32,
+      "code": "SC032",
+      "title": "El vergonzoso en palacio",
+      "author": "Tirso de Molina",
+      "note": "Scribd SC032.",
+      "flagged": false
+    },
+    {
+      "number": 33,
+      "code": "SC033",
+      "title": "La luna nueva",
+      "author": "Rabindranath Tagore",
+      "note": "Scribd SC033.",
+      "flagged": false
+    },
+    {
+      "number": 34,
+      "code": "SC034",
+      "title": "Lazarillo de Tormes",
+      "author": "Anónimo (Sin autor in Scribd)",
+      "note": "Scribd SC034 “SIN AUTOR”.",
+      "flagged": true
+    },
+    {
+      "number": 35,
+      "code": "SC035",
+      "title": "Milagros de Nuestra Señora",
+      "author": "Gonzalo de Berceo",
+      "note": "Scribd SC035. ELEM image title adds: Vida de Santo Domingo de Silos; Vida de San Millán de Cogolla; Vida de Santa Oria; Martirio de San Lorenzo.",
+      "flagged": false
+    },
+    {
+      "number": 36,
+      "code": "SC036",
+      "title": "Popol Vuh",
+      "author": "Anónimo (Sin autor in Scribd)",
+      "note": "Scribd SC036 (spelled “POPOL WUJ” in Scribd).",
+      "flagged": true
+    },
+    {
+      "number": 37,
+      "code": "SC037",
+      "title": "Teogonía e Historia de los mexicanos",
+      "author": "Ángel María Garibay Kintana",
+      "note": "Scribd SC037.",
+      "flagged": false
+    },
+    {
+      "number": 38,
+      "code": "SC038",
+      "title": "Historia de la literatura hispanoamericana",
+      "author": "Raimundo Lazo",
+      "note": "Scribd SC038. General history — distinct from no. 65.",
+      "flagged": true
+    },
+    {
+      "number": 39,
+      "code": "SC039",
+      "title": "Ensayo político sobre el reino de la Nueva España",
+      "author": "Alejandro de Humboldt",
+      "note": "Scribd SC039.",
+      "flagged": false
+    },
+    {
+      "number": 40,
+      "code": "SC040",
+      "title": "Florecillas de San Francisco de Asís",
+      "author": "Francisco de Asís (San)",
+      "note": "Scribd SC040.",
+      "flagged": false
+    },
+    {
+      "number": 41,
+      "code": "SC041",
+      "title": "La vida es sueño ; El alcalde de Zalamea",
+      "author": "Pedro Calderón de la Barca",
+      "note": "Scribd SC041, short title “VIDA ES SUEÑO EL ALCALDE DE ZALAMEA, LA”. Fuller contents not verified beyond these two works.",
+      "flagged": true
+    },
+    {
+      "number": 42,
+      "code": "SC042",
+      "title": "Azul",
+      "author": "Rubén Darío",
+      "note": "Scribd SC042. ELEM fuller contents: Azul; El salmo de la pluma; Cantos de vida y esperanza; Otros poemas.",
+      "flagged": false
+    },
+    {
+      "number": 43,
+      "code": "SC043",
+      "title": "Poesía tradicional de los judíos españoles",
+      "author": "Sin autor (anónimo / antología)",
+      "note": "Scribd SC043 “SIN AUTOR”. ELEM: no. 43, 1966.",
+      "flagged": true
+    },
+    {
+      "number": 44,
+      "code": "SC044",
+      "title": "Historia de la literatura mexicana",
+      "author": "Carlos González Peña",
+      "note": "Scribd SC044. ELEM lists this under Narrativa (1928 ed. cited as no. 44).",
+      "flagged": false
+    },
+    {
+      "number": 45,
+      "code": "SC045",
+      "title": "Historia de las divisiones territoriales de México",
+      "author": "Edmundo O'Gorman",
+      "note": "Scribd SC045.",
+      "flagged": false
+    },
+    {
+      "number": 46,
+      "code": "SC046",
+      "title": "María",
+      "author": "Jorge Isaacs",
+      "note": "Scribd SC046.",
+      "flagged": false
+    },
+    {
+      "number": 47,
+      "code": "SC047",
+      "title": "Revistas históricas sobre la intervención francesa en México",
+      "author": "José María Iglesias",
+      "note": "Scribd SC047, title truncated in Scribd.",
+      "flagged": false
+    },
+    {
+      "number": 48,
+      "code": "SC048",
+      "title": "Libro de los Salmos",
+      "author": "Sin autor",
+      "note": "Scribd SC048 “SIN AUTOR”.",
+      "flagged": true
+    },
+    {
+      "number": 49,
+      "code": "SC049",
+      "title": "Facundo (Facundo, civilización y barbarie)",
+      "author": "Domingo Faustino Sarmiento",
+      "note": "Scribd SC049 “FACUNDO”. Open Library/WorldCat: no. 49.",
+      "flagged": false
+    },
+    {
+      "number": 50,
+      "code": "SC050",
+      "title": "Las moradas",
+      "author": "Santa Teresa de Jesús",
+      "note": "Scribd SC050.",
+      "flagged": false
+    },
+    {
+      "number": 51,
+      "code": "SC051",
+      "title": "Sabiduría de Israel: tres obras de la cultura judía",
+      "author": "Ángel María Garibay (trad., sel. y notas)",
+      "note": "Scribd SC051 says “SIN AUTOR” — not followed for authorship. ELEM: traducción, selección y notas de Ángel María Garibay.",
+      "flagged": true
+    },
+    {
+      "number": 52,
+      "code": "SC052",
+      "title": "Diálogo de la lengua",
+      "author": "Juan de Valdés",
+      "note": "Scribd SC052.",
+      "flagged": false
+    },
+    {
+      "number": 53,
+      "code": "SC053",
+      "title": "El criterio",
+      "author": "Jaime Balmes (Jaime Luciano Balmes y Urpiá)",
+      "note": "Scribd SC053.",
+      "flagged": false
+    },
+    {
+      "number": 54,
+      "code": "SC054",
+      "title": "Proverbios de Salomón",
+      "author": "Sin autor",
+      "note": "Scribd SC054 “SIN AUTOR”.",
+      "flagged": true
+    },
+    {
+      "number": 55,
+      "code": "SC055",
+      "title": "Morelos, siervo de la nación",
+      "author": "Ubaldo Vargas Martínez",
+      "note": "Scribd SC055.",
+      "flagged": false
+    },
+    {
+      "number": 56,
+      "code": "SC056",
+      "title": "Pepita Jiménez",
+      "author": "Juan Valera",
+      "note": "Scribd SC056.",
+      "flagged": false
+    },
+    {
+      "number": 57,
+      "code": "SC057",
+      "title": "Los indios de México y Nueva España",
+      "author": "Bartolomé de las Casas (Fray)",
+      "note": "Scribd SC057.",
+      "flagged": false
+    },
+    {
+      "number": 58,
+      "code": "SC058",
+      "title": "Don Juan Tenorio",
+      "author": "José Zorrilla",
+      "note": "Scribd SC058.",
+      "flagged": false
+    },
+    {
+      "number": 59,
+      "code": "SC059",
+      "title": "La ciudad de Dios",
+      "author": "San Agustín",
+      "note": "Scribd SC059.",
+      "flagged": false
+    },
+    {
+      "number": 60,
+      "code": "SC060",
+      "title": "Boy",
+      "author": "Luis P. Coloma (Padre Luis Coloma)",
+      "note": "Scribd SC060. ELEM: no. 60, 1966.",
+      "flagged": false
+    },
+    {
+      "number": 61,
+      "code": "SC061",
+      "title": "El Zarco",
+      "author": "Ignacio Manuel Altamirano",
+      "note": "Scribd SC061.",
+      "flagged": false
+    },
+    {
+      "number": 62,
+      "code": "SC062",
+      "title": "Clemencia ; Cuentos de invierno",
+      "author": "Ignacio Manuel Altamirano",
+      "note": "Scribd SC062 “CLEMENCIA CUENTOS DE INVIERNO”. Fuller contents not verified beyond these works.",
+      "flagged": true
+    },
+    {
+      "number": 63,
+      "code": "SC063",
+      "title": "Astucia",
+      "author": "Luis Gonzaga Inclán",
+      "note": "Scribd SC063.",
+      "flagged": false
+    },
+    {
+      "number": 64,
+      "code": "SC064",
+      "title": "Peñas arriba",
+      "author": "José María de Pereda",
+      "note": "Scribd SC064.",
+      "flagged": false
+    },
+    {
+      "number": 65,
+      "code": "SC065",
+      "title": "Historia de la literatura hispanoamericana, 1780–1914",
+      "author": "Raimundo Lazo",
+      "note": "Scribd SC065. Discrepancy: 2000 ed. says 1780–1914; 1997 ed. says 1708–1914. Later (2000) edition followed.",
+      "flagged": true
+    },
+    {
+      "number": 66,
+      "code": "SC066",
+      "title": "Platero y yo",
+      "author": "Juan Ramón Jiménez",
+      "note": "Scribd SC066.",
+      "flagged": false
+    },
+    {
+      "number": 67,
+      "code": "SC067",
+      "title": "Las once comedias",
+      "author": "Aristófanes",
+      "note": "Scribd SC067.",
+      "flagged": false
+    },
+    {
+      "number": 68,
+      "code": "SC068",
+      "title": "Lecturas para mujeres",
+      "author": "Gabriela Mistral",
+      "note": "Scribd SC068.",
+      "flagged": false
+    },
+    {
+      "number": 69,
+      "code": "SC069",
+      "title": "Miau",
+      "author": "Benito Pérez Galdós",
+      "note": "Scribd SC069. ELEM: no. 69, 1967.",
+      "flagged": false
+    },
+    {
+      "number": 70,
+      "code": "SC070",
+      "title": "Ética nicomaquea",
+      "author": "Aristóteles",
+      "note": "Scribd SC070.",
+      "flagged": false
+    },
+    {
+      "number": 71,
+      "code": "SC071",
+      "title": "La Quijotita y su prima",
+      "author": "José Joaquín Fernández de Lizardi",
+      "note": "Scribd SC071.",
+      "flagged": false
+    },
+    {
+      "number": 72,
+      "code": "SC072",
+      "title": "La cabaña del tío Tom",
+      "author": "Harriet Beecher Stowe",
+      "note": "Scribd SC072.",
+      "flagged": false
+    },
+    {
+      "number": 73,
+      "code": "SC073",
+      "title": "Los tres mosqueteros",
+      "author": "Alejandro Dumas (Alexandre Dumas)",
+      "note": "Scribd SC073. ELEM: no. 73, 1967.",
+      "flagged": false
+    },
+    {
+      "number": 74,
+      "code": "SC074",
+      "title": "La vida en México",
+      "author": "Madame Calderón de la Barca",
+      "note": "Scribd SC074.",
+      "flagged": false
+    },
+    {
+      "number": 75,
+      "code": "SC075",
+      "title": "Veinte años después",
+      "author": "Alejandro Dumas (Alexandre Dumas)",
+      "note": "Scribd SC075. ELEM: no. 75, 1967.",
+      "flagged": false
+    },
+    {
+      "number": 76,
+      "code": "SC076",
+      "title": "Libro de buen amor",
+      "author": "Arcipreste de Hita (Juan Ruiz)",
+      "note": "Scribd SC076.",
+      "flagged": false
+    },
+    {
+      "number": 77,
+      "code": "SC077",
+      "title": "Los miserables",
+      "author": "Victor Hugo",
+      "note": "Scribd SC077.",
+      "flagged": false
+    },
+    {
+      "number": 78,
+      "code": "SC078",
+      "title": "Filosofía mexicana en sus hombres y en sus textos",
+      "author": "Antonio Ibargüengoitia Chico",
+      "note": "Scribd SC078.",
+      "flagged": false
+    },
+    {
+      "number": 79,
+      "code": "SC079",
+      "title": "Cuentos de la Alhambra",
+      "author": "Washington Irving",
+      "note": "Scribd SC079.",
+      "flagged": false
+    },
+    {
+      "number": 80,
+      "code": "SC080",
+      "title": "El fistol del diablo",
+      "author": "Manuel Payno",
+      "note": "Scribd SC080.",
+      "flagged": false
+    },
+    {
+      "number": 81,
+      "code": "SC081",
+      "title": "El sitio de Querétaro",
+      "author": "Sin autor",
+      "note": "Scribd SC081 “SIN AUTOR”. No compiler identified in sources checked — authorship unverified.",
+      "flagged": true
+    },
+    {
+      "number": 82,
+      "code": "SC082",
+      "title": "México desde 1808 hasta 1867",
+      "author": "Francisco de Paula Arrangoiz y Berzábal",
+      "note": "Scribd SC082.",
+      "flagged": false
+    },
+    {
+      "number": 83,
+      "code": "SC083",
+      "title": "Cuentos",
+      "author": "Hans Christian Andersen",
+      "note": "Scribd SC083.",
+      "flagged": false
+    },
+    {
+      "number": 84,
+      "code": "SC084",
+      "title": "El príncipe idiota",
+      "author": "Fiódor Mijáilovich Dostoievski",
+      "note": "Scribd SC084.",
+      "flagged": false
+    },
+    {
+      "number": 85,
+      "code": "SC085",
+      "title": "Poema de Mio Cid",
+      "author": "Anónimo (Sin autor in Scribd)",
+      "note": "Scribd SC085 “SIN AUTOR”.",
+      "flagged": true
+    },
+    {
+      "number": 86,
+      "code": "SC086",
+      "title": "Hamlet",
+      "author": "William Shakespeare",
+      "note": "Scribd SC086.",
+      "flagged": false
+    },
+    {
+      "number": 87,
+      "code": "SC087",
+      "title": "Ariel",
+      "author": "José Enrique Rodó",
+      "note": "Scribd SC087.",
+      "flagged": false
+    },
+    {
+      "number": 88,
+      "code": "SC088",
+      "title": "La Celestina",
+      "author": "Fernando de Rojas",
+      "note": "Scribd SC088.",
+      "flagged": false
+    },
+    {
+      "number": 89,
+      "code": "SC089",
+      "title": "Historia de la conquista de México",
+      "author": "Antonio de Solís y Rivadeneira",
+      "note": "Scribd SC089.",
+      "flagged": false
+    },
+    {
+      "number": 90,
+      "code": "SC090",
+      "title": "Escritos literarios",
+      "author": "Francisco Zarco",
+      "note": "Scribd SC090.",
+      "flagged": false
+    },
+    {
+      "number": 91,
+      "code": "SC091",
+      "title": "Pequeñeces",
+      "author": "Luis P. Coloma",
+      "note": "Scribd SC091.",
+      "flagged": false
+    },
+    {
+      "number": 92,
+      "code": "SC092",
+      "title": "Tomochic",
+      "author": "Heriberto Frías",
+      "note": "Scribd SC092.",
+      "flagged": false
+    },
+    {
+      "number": 93,
+      "code": "SC093",
+      "title": "Artículos",
+      "author": "Mariano José de Larra",
+      "note": "Scribd SC093.",
+      "flagged": false
+    },
+    {
+      "number": 94,
+      "code": "SC094",
+      "title": "Otelo",
+      "author": "William Shakespeare",
+      "note": "Scribd SC094.",
+      "flagged": false
+    },
+    {
+      "number": 95,
+      "code": "SC095",
+      "title": "Textos escogidos",
+      "author": "Enrique José Varona",
+      "note": "Scribd SC095.",
+      "flagged": false
+    },
+    {
+      "number": 96,
+      "code": "SC096",
+      "title": "Macbeth",
+      "author": "William Shakespeare",
+      "note": "Scribd SC096.",
+      "flagged": false
+    },
+    {
+      "number": 97,
+      "code": "SC097",
+      "title": "Cuentos",
+      "author": "Horacio Quiroga",
+      "note": "Scribd SC097. Open Library: no. 97.",
+      "flagged": false
+    },
+    {
+      "number": 98,
+      "code": "SC098",
+      "title": "Entremeses",
+      "author": "Miguel de Cervantes Saavedra",
+      "note": "Scribd SC098.",
+      "flagged": false
+    },
+    {
+      "number": 99,
+      "code": "SC099",
+      "title": "La Araucana",
+      "author": "Alonso de Ercilla",
+      "note": "Scribd SC099. ELEM: no. 99, 1968.",
+      "flagged": false
+    },
+    {
+      "number": 100,
+      "code": "SC100",
+      "title": "Obras completas",
+      "author": "Sor Juana Inés de la Cruz",
+      "note": "Scribd SC100.",
+      "flagged": false
+    },
+    {
+      "number": 101,
+      "code": "SC101",
+      "title": "Cuentos del general",
+      "author": "Vicente Riva Palacio",
+      "note": "Scribd SC101.",
+      "flagged": false
+    },
+    {
+      "number": 102,
+      "code": "SC102",
+      "title": "Poesía mexicana",
+      "author": "Varios autores (sel. Francisco Montes de Oca)",
+      "note": "Scribd SC102 “VARIOS AUTORES”. ELEM: selección de Francisco Montes de Oca, no. 102, 1968.",
+      "flagged": false
+    },
+    {
+      "number": 103,
+      "code": "SC103",
+      "title": "Lectura en voz alta",
+      "author": "Juan José Arreola",
+      "note": "Scribd SC103.",
+      "flagged": false
+    },
+    {
+      "number": 104,
+      "code": "SC104",
+      "title": "La gaviota",
+      "author": "Fernán Caballero",
+      "note": "Scribd SC104.",
+      "flagged": false
+    },
+    {
+      "number": 105,
+      "code": "SC105",
+      "title": "La cartuja de Parma",
+      "author": "Stendhal (Henri Beyle)",
+      "note": "Scribd SC105.",
+      "flagged": false
+    },
+    {
+      "number": 106,
+      "code": "SC106",
+      "title": "Los hermanos Karamazov",
+      "author": "Fiódor Mijáilovich Dostoievski",
+      "note": "Scribd SC106.",
+      "flagged": false
+    },
+    {
+      "number": 107,
+      "code": "SC107",
+      "title": "Doña perfecta ; Misericordia",
+      "author": "Benito Pérez Galdós",
+      "note": "Scribd SC107 short title “DOÑA PERFECTA” only — expanded title followed from Porrúa/catalogues. Porrúa site; MARC (UJED, UABCS, La Salle; 1a ed. 1968); CiNii same.",
+      "flagged": true
+    },
+    {
+      "number": 108,
+      "code": "SC108",
+      "title": "Crimen y castigo",
+      "author": "Fiódor Mijáilovich Dostoievski",
+      "note": "Scribd SC108.",
+      "flagged": false
+    },
+    {
+      "number": 109,
+      "code": "SC109",
+      "title": "Figuras de la pasión del Señor",
+      "author": "Gabriel Miró",
+      "note": "Scribd SC109.",
+      "flagged": false
+    },
+    {
+      "number": 110,
+      "code": "SC110",
+      "title": "La isla del tesoro",
+      "author": "Robert Louis Stevenson",
+      "note": "Scribd SC110.",
+      "flagged": false
+    },
+    {
+      "number": 111,
+      "code": "SC111",
+      "title": "De la tierra a la luna",
+      "author": "Julio Verne",
+      "note": "Scribd SC111.",
+      "flagged": false
+    },
+    {
+      "number": 112,
+      "code": "SC112",
+      "title": "Eugenia Grandet",
+      "author": "Honoré de Balzac",
+      "note": "Scribd SC112.",
+      "flagged": false
+    },
+    {
+      "number": 113,
+      "code": "SC113",
+      "title": "Contrato social o Principios de derecho político",
+      "author": "Jean-Jacques Rousseau",
+      "note": "Scribd SC113.",
+      "flagged": false
+    },
+    {
+      "number": 114,
+      "code": "SC114",
+      "title": "Veinte mil leguas de viaje submarino",
+      "author": "Julio Verne",
+      "note": "Scribd SC114.",
+      "flagged": false
+    },
+    {
+      "number": 115,
+      "code": "SC115",
+      "title": "Motivos de Proteo",
+      "author": "José Enrique Rodó",
+      "note": "Scribd SC115.",
+      "flagged": false
+    },
+    {
+      "number": 116,
+      "code": "SC116",
+      "title": "Viaje al centro de la tierra",
+      "author": "Julio Verne",
+      "note": "Scribd SC116.",
+      "flagged": false
+    },
+    {
+      "number": 117,
+      "code": "SC117",
+      "title": "Episodios nacionales: Trafalgar",
+      "author": "Benito Pérez Galdós",
+      "note": "Scribd SC117. ELEM: no. 117, 1969.",
+      "flagged": false
+    },
+    {
+      "number": 118,
+      "code": "SC118",
+      "title": "Pensativa",
+      "author": "Jesús Goytortúa Santos",
+      "note": "Scribd SC118.",
+      "flagged": false
+    },
+    {
+      "number": 119,
+      "code": "SC119",
+      "title": "Cumbres borrascosas",
+      "author": "Emily Brontë",
+      "note": "Scribd SC119.",
+      "flagged": false
+    },
+    {
+      "number": 120,
+      "code": "SC120",
+      "title": "Metafísica",
+      "author": "Aristóteles",
+      "note": "Scribd SC120.",
+      "flagged": false
+    },
+    {
+      "number": 121,
+      "code": "SC121",
+      "title": "Cuentos de Grimm",
+      "author": "Hermanos Grimm (Jacob y Wilhelm Grimm)",
+      "note": "Scribd SC121 names only Wilhelm Karl Grimm — flagged: the volume is the brothers' tales; Scribd names only Wilhelm.",
+      "flagged": true
+    },
+    {
+      "number": 122,
+      "code": "SC122",
+      "title": "Cantares de gesta medievales",
+      "author": "Manuel Alvar (sel.)",
+      "note": "Scribd SC122. ELEM: no. 122, 1969.",
+      "flagged": false
+    },
+    {
+      "number": 123,
+      "code": "SC123",
+      "title": "La isla misteriosa",
+      "author": "Julio Verne",
+      "note": "Scribd SC123.",
+      "flagged": false
+    },
+    {
+      "number": 124,
+      "code": "SC124",
+      "title": "Tratados de lógica",
+      "author": "Aristóteles",
+      "note": "Scribd SC124.",
+      "flagged": false
+    },
+    {
+      "number": 125,
+      "code": "SC125",
+      "title": "Tradiciones peruanas",
+      "author": "Ricardo Palma",
+      "note": "Scribd SC125.",
+      "flagged": false
+    },
+    {
+      "number": 126,
+      "code": "SC126",
+      "title": "Mujercitas",
+      "author": "Louisa May Alcott",
+      "note": "Scribd SC126.",
+      "flagged": false
+    },
+    {
+      "number": 127,
+      "code": "SC127",
+      "title": "David Copperfield",
+      "author": "Charles Dickens",
+      "note": "Scribd SC127 “DICKENS, CARLOS”.",
+      "flagged": false
+    },
+    {
+      "number": 128,
+      "code": "SC128",
+      "title": "El escándalo",
+      "author": "Pedro Antonio de Alarcón",
+      "note": "Scribd SC128.",
+      "flagged": false
+    },
+    {
+      "number": 129,
+      "code": "SC129",
+      "title": "Historia de los indios de la Nueva España",
+      "author": "Toribio de Benavente Motolinía",
+      "note": "Scribd SC129.",
+      "flagged": false
+    },
+    {
+      "number": 130,
+      "code": "SC130",
+      "title": "Episodios nacionales: El 19 de marzo y el 2 de mayo",
+      "author": "Benito Pérez Galdós",
+      "note": "Scribd SC130. ELEM: no. 130, 1979 (in one ELEM author list).",
+      "flagged": false
+    },
+    {
+      "number": 131,
+      "code": "SC131",
+      "title": "Amadís de Gaula",
+      "author": "Anónimo (Sin autor in Scribd)",
+      "note": "Scribd SC131 “SIN AUTOR”.",
+      "flagged": true
+    },
+    {
+      "number": 132,
+      "code": "SC132",
+      "title": "Las almas muertas o Las aventuras de Chichikov",
+      "author": "Nikolái Vasílievich Gógol",
+      "note": "Scribd SC132.",
+      "flagged": false
+    },
+    {
+      "number": 133,
+      "code": "SC133",
+      "title": "El retrato de Dorian Gray",
+      "author": "Oscar Wilde",
+      "note": "Scribd SC133.",
+      "flagged": false
+    },
+    {
+      "number": 134,
+      "code": "SC134",
+      "title": "El niño de la bola",
+      "author": "Pedro Antonio de Alarcón",
+      "note": "Scribd SC134.",
+      "flagged": false
+    },
+    {
+      "number": 135,
+      "code": "SC135",
+      "title": "Sonatas de primavera",
+      "author": "Ramón del Valle-Inclán",
+      "note": "Scribd SC135. Only the Primavera sonata is named in Scribd; fuller “Sonatas” contents not verified.",
+      "flagged": true
+    },
+    {
+      "number": 136,
+      "code": "SC136",
+      "title": "Las mil y una noches",
+      "author": "Anónimo (Sin autor in Scribd)",
+      "note": "Scribd SC136 “SIN AUTOR”.",
+      "flagged": true
+    },
+    {
+      "number": 137,
+      "code": "SC137",
+      "title": "Cien mejores poesías de la lengua castellana",
+      "author": "Sin autor (antología)",
+      "note": "Scribd SC137 “SIN AUTOR”. ELEM image title: “Las cien mejores poesías de la lengua castellana”, 1970. Selector not identified in sources checked.",
+      "flagged": true
+    },
+    {
+      "number": 138,
+      "code": "SC138",
+      "title": "Ivanhoe o El cruzado",
+      "author": "Walter Scott",
+      "note": "Scribd SC138.",
+      "flagged": false
+    },
+    {
+      "number": 139,
+      "code": "SC139",
+      "title": "Las leyes",
+      "author": "Platón",
+      "note": "Scribd SC139.",
+      "flagged": false
+    },
+    {
+      "number": 140,
+      "code": "SC140",
+      "title": "Aventuras de Robinson Crusoe",
+      "author": "Daniel Defoe",
+      "note": "Scribd SC140.",
+      "flagged": false
+    },
+    {
+      "number": 141,
+      "code": "SC141",
+      "title": "Sus mejores páginas",
+      "author": "José Martí",
+      "note": "Scribd SC141.",
+      "flagged": false
+    },
+    {
+      "number": 142,
+      "code": "SC142",
+      "title": "Confesiones",
+      "author": "San Agustín",
+      "note": "Scribd SC142.",
+      "flagged": false
+    },
+    {
+      "number": 143,
+      "code": "SC143",
+      "title": "Historia de la antigua o Baja California",
+      "author": "Francisco Javier Clavijero",
+      "note": "Scribd SC143.",
+      "flagged": false
+    },
+    {
+      "number": 144,
+      "code": "SC144",
+      "title": "Comedias: Tartufo ; El burgués gentilhombre ; El misántropo ; El enfermo imaginario",
+      "author": "Molière (Jean-Baptiste Poquelin)",
+      "note": "Scribd SC144 short title “COMEDIAS”. Contents from UJED/La Salle MARC, no. 144, 1970/1972, pról. Rafael Solana. Distinct from no. 149.",
+      "flagged": true
+    },
+    {
+      "number": 145,
+      "code": "SC145",
+      "title": "La perfecta casada ; Cantar de los cantares ; Poesías originales",
+      "author": "Fray Luis de León",
+      "note": "Scribd SC145 short title “PERFECTA CASADA, LA”. Fuller title from UJED/ELEM shelf lists.",
+      "flagged": true
+    },
+    {
+      "number": 146,
+      "code": "SC146",
+      "title": "Juárez, su obra y su tiempo",
+      "author": "Justo Sierra",
+      "note": "Scribd SC146.",
+      "flagged": false
+    },
+    {
+      "number": 147,
+      "code": "SC147",
+      "title": "Eneida",
+      "author": "Virgilio (Publio Virgilio Marón)",
+      "note": "Scribd SC147. ELEM/UJED fuller contents: Eneida; Geórgicas; Bucólicas.",
+      "flagged": false
+    },
+    {
+      "number": 148,
+      "code": "SC148",
+      "title": "Sor Juana Inés de la Cruz: ensayo de psicología",
+      "author": "Ezequiel Adeodato Chávez",
+      "note": "Scribd SC148.",
+      "flagged": false
+    },
+    {
+      "number": 149,
+      "code": "SC149",
+      "title": "Comedias: El avaro ; Las preciosas ridículas ; El médico a la fuerza ; La escuela de las mujeres ; Las mujeres sabias",
+      "author": "Molière (Jean-Baptiste Poquelin)",
+      "note": "Scribd SC149 short title “COMEDIAS” (same short title as 144, different volume). Contents from UJED/La Salle MARC, no. 149, 1970, pról. Rafael Solana. One Ibero record erroneously repeats no. 144 contents — not followed.",
+      "flagged": true
+    },
+    {
+      "number": 150,
+      "code": "SC150",
+      "title": "Historia de la conquista de México",
+      "author": "William H. Prescott",
+      "note": "Scribd SC150.",
+      "flagged": false
+    },
+    {
+      "number": 151,
+      "code": "SC151",
+      "title": "Antigua poesía española lírica y narrativa, siglos XI–XIII",
+      "author": "Manuel Alvar (pról. y sel.)",
+      "note": "Scribd SC151. ELEM: pról./sel. Manuel Alvar López, no. 151, 1970.",
+      "flagged": false
+    },
+    {
+      "number": 152,
+      "code": "SC152",
+      "title": "El príncipe",
+      "author": "Nicolás Maquiavelo",
+      "note": "Scribd SC152.",
+      "flagged": false
+    },
+    {
+      "number": 153,
+      "code": "SC153",
+      "title": "Tabaré",
+      "author": "Juan Zorrilla de San Martín",
+      "note": "Scribd SC153. ELEM: estudio crítico de Raimundo Lazo, no. 153, 1970.",
+      "flagged": false
+    },
+    {
+      "number": 154,
+      "code": "SC154",
+      "title": "La calandria",
+      "author": "Rafael Delgado",
+      "note": "Scribd SC154.",
+      "flagged": false
+    },
+    {
+      "number": 155,
+      "code": "SC155",
+      "title": "El maravilloso viaje de Nils Holgersson",
+      "author": "Selma Lagerlöf",
+      "note": "Scribd SC155.",
+      "flagged": false
+    },
+    {
+      "number": 156,
+      "code": "SC156",
+      "title": "Cuentos",
+      "author": "E. T. A. Hoffmann (Ernest Theodor Amadeus Hoffmann)",
+      "note": "Scribd SC156.",
+      "flagged": false
+    },
+    {
+      "number": 157,
+      "code": "SC157",
+      "title": "Corazón: diario de un niño",
+      "author": "Edmundo de Amicis",
+      "note": "Scribd SC157.",
+      "flagged": false
+    },
+    {
+      "number": 158,
+      "code": "SC158",
+      "title": "Episodios nacionales: Napoleón en Chamartín",
+      "author": "Benito Pérez Galdós",
+      "note": "Scribd SC158. ELEM: no. 158, 1970.",
+      "flagged": false
+    },
+    {
+      "number": 159,
+      "code": "SC159",
+      "title": "Emilio o De la educación",
+      "author": "Jean-Jacques Rousseau",
+      "note": "Scribd SC159. Porrúa site also cites “Emilio… (Núm. 159)”.",
+      "flagged": false
+    },
+    {
+      "number": 160,
+      "code": "SC160",
+      "title": "Quo vadis",
+      "author": "Henryk Sienkiewicz",
+      "note": "Scribd SC160 “SIENKIEWICZ, ENRIQUE”.",
+      "flagged": false
+    },
+    {
+      "number": 161,
+      "code": "SC161",
+      "title": "Fabiola o La Iglesia de las catacumbas",
+      "author": "Nicholas Wiseman",
+      "note": "Scribd SC161.",
+      "flagged": false
+    },
+    {
+      "number": 162,
+      "code": "SC162",
+      "title": "Don Álvaro o La fuerza del sino",
+      "author": "Duque de Rivas (Ángel de Saavedra)",
+      "note": "Scribd SC162.",
+      "flagged": false
+    },
+    {
+      "number": 163,
+      "code": "SC163",
+      "title": "Vida y hechos de Estebanillo González",
+      "author": "Anónimo (Sin autor in Scribd)",
+      "note": "Scribd SC163 “SIN AUTOR”.",
+      "flagged": true
+    },
+    {
+      "number": 164,
+      "code": "SC164",
+      "title": "Lecciones preliminares de filosofía",
+      "author": "Manuel García Morente",
+      "note": "Scribd SC164.",
+      "flagged": false
+    },
+    {
+      "number": 165,
+      "code": "SC165",
+      "title": "Hernán Cortés",
+      "author": "Carlos Pereyra",
+      "note": "Scribd SC165.",
+      "flagged": false
+    },
+    {
+      "number": 166,
+      "code": "SC166",
+      "title": "Episodios nacionales: Gerona y Cádiz",
+      "author": "Benito Pérez Galdós",
+      "note": "Scribd SC166. ELEM: no. 166, 1971.",
+      "flagged": false
+    },
+    {
+      "number": 167,
+      "code": "SC167",
+      "title": "Didáctica magna",
+      "author": "Juan Amós Comenio",
+      "note": "Scribd SC167. Porrúa site also cites “Didáctica Magna… (Núm. 167)”.",
+      "flagged": false
+    },
+    {
+      "number": 168,
+      "code": "SC168",
+      "title": "La vuelta al mundo en ochenta días",
+      "author": "Julio Verne",
+      "note": "Scribd SC168. UJED shelf note lists this no. also with “Las tribulaciones de un chino en China” — unverified expansion, not adopted in title.",
+      "flagged": true
+    },
+    {
+      "number": 169,
+      "code": "SC169",
+      "title": "Don Segundo Sombra",
+      "author": "Ricardo Güiraldes",
+      "note": "Scribd SC169.",
+      "flagged": false
+    },
+    {
+      "number": 170,
+      "code": "SC170",
+      "title": "Ben-Hur",
+      "author": "Lew Wallace",
+      "note": "Scribd SC170 “BEN HUR”.",
+      "flagged": false
+    },
+    {
+      "number": 171,
+      "code": "SC171",
+      "title": "Plenitud ; Perlas negras ; Místicas ; Los jardines interiores ; El estanque de los lotos",
+      "author": "Amado Nervo",
+      "note": "Scribd SC171 short title “PLENITUD” only — expanded title from ELEM/MARC. ELEM: no. 171, 1971, pról. Ernesto Mejía Sánchez; Ibero/UJED MARC same contents.",
+      "flagged": true
+    },
+    {
+      "number": 172,
+      "code": "SC172",
+      "title": "La vorágine",
+      "author": "José Eustasio Rivera",
+      "note": "Scribd SC172.",
+      "flagged": false
+    },
+    {
+      "number": 173,
+      "code": "SC173",
+      "title": "El sí de las niñas ; La comedia nueva o El café ; La derrota de los pedantes ; Lección poética",
+      "author": "Leandro Fernández de Moratín",
+      "note": "Scribd SC173 short title “SI DE LAS NIÑAS, EL”. Fuller contents from UJED shelf list.",
+      "flagged": true
+    },
+    {
+      "number": 174,
+      "code": "SC174",
+      "title": "Romancero viejo y tradicional",
+      "author": "Manuel Alvar (sel.)",
+      "note": "Scribd SC174. ELEM: sel./introd./trad. Manuel Alvar López, no. 174, 1971.",
+      "flagged": false
+    },
+    {
+      "number": 175,
+      "code": "SC175",
+      "title": "La amada inmóvil ; Serenidad ; Elevación ; La última luna",
+      "author": "Amado Nervo",
+      "note": "Scribd SC175 short title “AMADA INMOVIL, LA”. Fuller title from ELEM (no. 175, 1971, pról. Ernesto Mejía Sánchez).",
+      "flagged": true
+    },
+    {
+      "number": 176,
+      "code": "SC176",
+      "title": "Los nueve libros de la historia",
+      "author": "Heródoto",
+      "note": "Scribd SC176. ELEM: introd. Edmundo O'Gorman, no. 176, 1971.",
+      "flagged": false
+    },
+    {
+      "number": 177,
+      "code": "SC177",
+      "title": "Discurso del método ; Meditaciones metafísicas ; Reglas para la dirección del espíritu ; Principios de la filosofía",
+      "author": "René Descartes",
+      "note": "Scribd SC177 short title “DISCURSO DEL METODO”. Fuller contents from UJED shelf list.",
+      "flagged": true
+    },
+    {
+      "number": 178,
+      "code": "SC178",
+      "title": "Los novios",
+      "author": "Alessandro Manzoni",
+      "note": "Scribd SC178 “MANZONI, ALEJANDRO”.",
+      "flagged": false
+    },
+    {
+      "number": 179,
+      "code": "SC179",
+      "title": "La novela andina",
+      "author": "Raimundo Lazo",
+      "note": "Scribd SC179.",
+      "flagged": false
+    },
+    {
+      "number": 180,
+      "code": "SC180",
+      "title": "Miguel Strogoff",
+      "author": "Julio Verne",
+      "note": "Scribd SC180.",
+      "flagged": false
+    },
+    {
+      "number": 181,
+      "code": "SC181",
+      "title": "La ciudad antigua",
+      "author": "Fustel de Coulanges (Numa Denis Fustel de Coulanges)",
+      "note": "Scribd SC181.",
+      "flagged": false
+    },
+    {
+      "number": 182,
+      "code": "SC182",
+      "title": "Guzmán de Alfarache",
+      "author": "Mateo Alemán",
+      "note": "Scribd SC182.",
+      "flagged": false
+    },
+    {
+      "number": 183,
+      "code": "SC183",
+      "title": "Cinco semanas en globo",
+      "author": "Julio Verne",
+      "note": "Scribd SC183.",
+      "flagged": false
+    },
+    {
+      "number": 184,
+      "code": "SC184",
+      "title": "El romanticismo",
+      "author": "Raimundo Lazo",
+      "note": "Scribd SC184.",
+      "flagged": false
+    },
+    {
+      "number": 185,
+      "code": "SC185",
+      "title": "Fortunata y Jacinta",
+      "author": "Benito Pérez Galdós",
+      "note": "Scribd SC185. ELEM: no. 185, 1971.",
+      "flagged": false
+    },
+    {
+      "number": 186,
+      "code": "SC186",
+      "title": "Un capitán de quince años",
+      "author": "Julio Verne",
+      "note": "Scribd SC186.",
+      "flagged": false
+    },
+    {
+      "number": 187,
+      "code": "SC187",
+      "title": "Enciclopedia de las ciencias filosóficas",
+      "author": "Georg Wilhelm Friedrich Hegel",
+      "note": "Scribd SC187.",
+      "flagged": false
+    },
+    {
+      "number": 188,
+      "code": "SC188",
+      "title": "El mártir del Gólgota",
+      "author": "Enrique Pérez Escrich",
+      "note": "Scribd SC188.",
+      "flagged": false
+    },
+    {
+      "number": 189,
+      "code": "SC189",
+      "title": "Dos años de vacaciones",
+      "author": "Julio Verne",
+      "note": "Scribd SC189.",
+      "flagged": false
+    },
+    {
+      "number": 190,
+      "code": "SC190",
+      "title": "El Ramayana",
+      "author": "Valmiki",
+      "note": "Scribd SC190. ELEM: no. 190, 1971.",
+      "flagged": false
+    },
+    {
+      "number": 191,
+      "code": "SC191",
+      "title": "Del espíritu de las leyes",
+      "author": "Montesquieu (Charles-Louis de Secondat)",
+      "note": "Scribd SC191.",
+      "flagged": false
+    },
+    {
+      "number": 192,
+      "code": "SC192",
+      "title": "Amalia",
+      "author": "José Mármol",
+      "note": "Scribd SC192.",
+      "flagged": false
+    },
+    {
+      "number": 193,
+      "code": "SC193",
+      "title": "El cerro de las campanas",
+      "author": "Juan Antonio Mateos",
+      "note": "Scribd SC193.",
+      "flagged": false
+    },
+    {
+      "number": 194,
+      "code": "SC194",
+      "title": "El paraíso perdido",
+      "author": "John Milton",
+      "note": "Scribd SC194. ELEM: no. 194, 1971.",
+      "flagged": false
+    },
+    {
+      "number": 195,
+      "code": "SC195",
+      "title": "Razón y pasión de Sor Juana",
+      "author": "Anita Arroyo",
+      "note": "Scribd SC195.",
+      "flagged": false
+    },
+    {
+      "number": 196,
+      "code": "SC196",
+      "title": "Viajes de Gulliver",
+      "author": "Jonathan Swift",
+      "note": "Scribd SC196.",
+      "flagged": false
+    },
+    {
+      "number": 197,
+      "code": "SC197",
+      "title": "El sol de mayo",
+      "author": "Juan Antonio Mateos",
+      "note": "Scribd SC197. ELEM image title: “El sol de mayo: memorias de la intervención: novela histórica”.",
+      "flagged": false
+    },
+    {
+      "number": 198,
+      "code": "SC198",
+      "title": "Musa callejera",
+      "author": "Guillermo Prieto",
+      "note": "Scribd SC198.",
+      "flagged": false
+    },
+    {
+      "number": 199,
+      "code": "SC199",
+      "title": "Cárcel de amor",
+      "author": "Diego de San Pedro",
+      "note": "Scribd SC199.",
+      "flagged": false
+    },
+    {
+      "number": 200,
+      "code": "SC200",
+      "title": "La grandeza mexicana",
+      "author": "Bernardo de Balbuena",
+      "note": "Scribd SC200. Open Library: no. 200, 1971. ELEM fuller contents: Grandeza mexicana; Fragmentos del Siglo de Oro; El Bernardo; Compendio apologético en alabanza de la poesía.",
+      "flagged": false
+    },
+    {
+      "number": 201,
+      "code": "SC201",
+      "title": "La guerra y la paz",
+      "author": "Lev Nikoláievich Tolstói",
+      "note": "Scribd SC201.",
+      "flagged": false
+    },
+    {
+      "number": 202,
+      "code": "SC202",
+      "title": "Obras poéticas",
+      "author": "José de Espronceda",
+      "note": "Scribd SC202. ELEM: no. 202, 1972.",
+      "flagged": false
+    },
+    {
+      "number": 203,
+      "code": "SC203",
+      "title": "Crítica de la razón pura",
+      "author": "Immanuel Kant",
+      "note": "Scribd SC203 “KANT, MANUEL”.",
+      "flagged": false
+    },
+    {
+      "number": 204,
+      "code": "SC204",
+      "title": "El libro de las tierras vírgenes",
+      "author": "Rudyard Kipling",
+      "note": "Scribd SC204.",
+      "flagged": false
+    },
+    {
+      "number": 205,
+      "code": "SC205",
+      "title": "Ana Karenina",
+      "author": "Lev Nikoláievich Tolstói",
+      "note": "Scribd SC205.",
+      "flagged": false
+    },
+    {
+      "number": 206,
+      "code": "SC206",
+      "title": "Teogonía",
+      "author": "Hesíodo",
+      "note": "Scribd SC206.",
+      "flagged": false
+    },
+    {
+      "number": 207,
+      "code": "SC207",
+      "title": "La India literaria",
+      "author": "Varios autores",
+      "note": "Scribd SC207 “VARIOS AUTORES”.",
+      "flagged": false
+    },
+    {
+      "number": 208,
+      "code": "SC208",
+      "title": "Los capítulos que se le olvidaron a Cervantes",
+      "author": "Juan Montalvo",
+      "note": "Scribd SC208.",
+      "flagged": false
+    },
+    {
+      "number": 209,
+      "code": "SC209",
+      "title": "Las aventuras de Tom Sawyer",
+      "author": "Mark Twain",
+      "note": "Scribd SC209. ELEM: Porrúa (Sepan Cuantos…; 209), 1972, introd. Arturo Souto Alabarce.",
+      "flagged": false
+    },
+    {
+      "number": 210,
+      "code": "SC210",
+      "title": "Narraciones extraordinarias",
+      "author": "Edgar Allan Poe",
+      "note": "Scribd SC210.",
+      "flagged": false
+    },
+    {
+      "number": 211,
+      "code": "SC211",
+      "title": "Breve historia de la literatura italiana",
+      "author": "Federico Ferro Gay",
+      "note": "Scribd SC211.",
+      "flagged": false
+    },
+    {
+      "number": 212,
+      "code": "SC212",
+      "title": "Fundamentación de la metafísica de las costumbres",
+      "author": "Immanuel Kant",
+      "note": "Scribd SC212. Some booksellers add “Crítica de la razón práctica” as a second work — not verified from ELEM/MARC; not adopted.",
+      "flagged": true
+    },
+    {
+      "number": 213,
+      "code": "SC213",
+      "title": "La hermana San Sulpicio",
+      "author": "Armando Palacio Valdés",
+      "note": "Scribd SC213.",
+      "flagged": false
+    },
+    {
+      "number": 214,
+      "code": "SC214",
+      "title": "Tú eres la paz",
+      "author": "Gregorio Martínez Sierra",
+      "note": "Scribd SC214.",
+      "flagged": false
+    },
+    {
+      "number": 215,
+      "code": "SC215",
+      "title": "Alicia en el país de las maravillas",
+      "author": "Lewis Carroll",
+      "note": "Scribd SC215.",
+      "flagged": false
+    },
+    {
+      "number": 216,
+      "code": "SC216",
+      "title": "Martín Fierro",
+      "author": "José Hernández",
+      "note": "Scribd SC216.",
+      "flagged": false
+    },
+    {
+      "number": 217,
+      "code": "SC217",
+      "title": "El modernismo: su filosofía, su estética y técnica",
+      "author": "Arqueles Vela",
+      "note": "Scribd SC217.",
+      "flagged": false
+    },
+    {
+      "number": 218,
+      "code": "SC218",
+      "title": "El indio",
+      "author": "Gregorio López y Fuentes",
+      "note": "Scribd SC218.",
+      "flagged": false
+    },
+    {
+      "number": 219,
+      "code": "SC219",
+      "title": "El Rabinal Achí",
+      "author": "Luis Cardoza y Aragón (versión)",
+      "note": "Scribd SC219. The work is the Maya-Quiché drama; Cardoza y Aragón is the modern version/editor — attribution, not original author.",
+      "flagged": true
+    },
+    {
+      "number": 220,
+      "code": "SC220",
+      "title": "Sandokan",
+      "author": "Emilio Salgari",
+      "note": "Scribd SC220. ELEM image title: “Sandokan; La mujer del pirata”. Fuller contents not verified beyond Scribd short title.",
+      "flagged": true
+    },
+    {
+      "number": 221,
+      "code": "SC221",
+      "title": "Hogar y patria",
+      "author": "Juan de Dios Peza",
+      "note": "Scribd SC221. ELEM: no. 221, 1972.",
+      "flagged": false
+    },
+    {
+      "number": 222,
+      "code": "SC222",
+      "title": "A ninguna de las tres",
+      "author": "Fernando Calderón",
+      "note": "Scribd SC222.",
+      "flagged": false
+    },
+    {
+      "number": 223,
+      "code": "SC223",
+      "title": "Flor de leyendas ; La sirena varada ; La dama del alba ; La barca sin pescador",
+      "author": "Alejandro Casona",
+      "note": "Scribd SC223 short title “FLOR DE LEYENDAS”. Fuller title from ELEM (no. 223, 1972, pról. Antonio Magaña Esquivel).",
+      "flagged": true
+    },
+    {
+      "number": 224,
+      "code": "SC224",
+      "title": "Recuerdos y esperanzas",
+      "author": "Juan de Dios Peza",
+      "note": "Scribd SC224. ELEM fuller contents: Recuerdos y esperanzas; Flores del alma y versos festivos.",
+      "flagged": false
+    },
+    {
+      "number": 225,
+      "code": "SC225",
+      "title": "La regenta",
+      "author": "Leopoldo Alas «Clarín»",
+      "note": "Scribd SC225.",
+      "flagged": false
+    },
+    {
+      "number": 226,
+      "code": "SC226",
+      "title": "Gertrudis Gómez de Avellaneda",
+      "author": "Raimundo Lazo",
+      "note": "Scribd SC226. Flag: Lazo is the author of the study; Avellaneda is the subject/poet studied, not the author of the volume.",
+      "flagged": true
+    },
+    {
+      "number": 227,
+      "code": "SC227",
+      "title": "Cecilia Valdés",
+      "author": "Cirilo Villaverde",
+      "note": "Scribd SC227.",
+      "flagged": false
+    },
+    {
+      "number": 228,
+      "code": "SC228",
+      "title": "Obras completas",
+      "author": "San Juan de la Cruz",
+      "note": "Scribd SC228. ELEM: no. 228, 1973.",
+      "flagged": false
+    },
+    {
+      "number": 229,
+      "code": "SC229",
+      "title": "Cantigas de Santa María",
+      "author": "Alfonso X el Sabio",
+      "note": "Scribd SC229.",
+      "flagged": false
+    },
+    {
+      "number": 230,
+      "code": "SC230",
+      "title": "Los oficios o Los deberes",
+      "author": "Marco Tulio Cicerón",
+      "note": "Scribd SC230.",
+      "flagged": false
+    },
+    {
+      "number": 231,
+      "code": "SC231",
+      "title": "La casa de la Troya",
+      "author": "Alejandro Pérez Lugín",
+      "note": "Scribd SC231.",
+      "flagged": false
+    },
+    {
+      "number": 232,
+      "code": "SC232",
+      "title": "Francisco I. Madero",
+      "author": "Alfonso Taracena",
+      "note": "Scribd SC232.",
+      "flagged": false
+    },
+    {
+      "number": 233,
+      "code": "SC233",
+      "title": "Vida de Marcos de Obregón",
+      "author": "Vicente Espinel",
+      "note": "Scribd SC233.",
+      "flagged": false
+    },
+    {
+      "number": 234,
+      "code": "SC234",
+      "title": "Tratado de la república",
+      "author": "Marco Tulio Cicerón",
+      "note": "Scribd SC234.",
+      "flagged": false
+    },
+    {
+      "number": 235,
+      "code": "SC235",
+      "title": "Currito de la Cruz",
+      "author": "Alejandro Pérez Lugín",
+      "note": "Scribd SC235.",
+      "flagged": false
+    },
+    {
+      "number": 236,
+      "code": "SC236",
+      "title": "Ismaelillo ; La Edad de Oro ; Versos sencillos",
+      "author": "José Martí",
+      "note": "Scribd SC236 short title “ISMAELILLO”. Fuller title from ELEM (no. 236, 1973, pról. Raimundo Lazo).",
+      "flagged": true
+    },
+    {
+      "number": 237,
+      "code": "SC237",
+      "title": "Corona de sombra",
+      "author": "Rodolfo Usigli",
+      "note": "Scribd SC237.",
+      "flagged": false
+    },
+    {
+      "number": 238,
+      "code": "SC238",
+      "title": "La importancia de llamarse Ernesto",
+      "author": "Oscar Wilde",
+      "note": "Scribd SC238.",
+      "flagged": false
+    },
+    {
+      "number": 239,
+      "code": "SC239",
+      "title": "Los piratas de la Malasia",
+      "author": "Emilio Salgari",
+      "note": "Scribd SC239. Note: “Los dos rivales; Los tigres de la Malasia” is no. 242, not 239 — do not conflate.",
+      "flagged": false
+    },
+    {
+      "number": 240,
+      "code": "SC240",
+      "title": "Odas y epodos",
+      "author": "Horacio (Quinto Horacio Flaco)",
+      "note": "Scribd SC240.",
+      "flagged": false
+    },
+    {
+      "number": 241,
+      "code": "SC241",
+      "title": "Filosofía elemental",
+      "author": "Jaime Balmes",
+      "note": "Scribd SC241.",
+      "flagged": false
+    },
+    {
+      "number": 242,
+      "code": "SC242",
+      "title": "Los dos rivales ; Los tigres de la Malasia",
+      "author": "Emilio Salgari",
+      "note": "Scribd SC242 short title “DOS RIVALES, LOS”. Fuller title from ELEM image title.",
+      "flagged": true
+    },
+    {
+      "number": 243,
+      "code": "SC243",
+      "title": "Análisis de la expresión literaria",
+      "author": "Arqueles Vela",
+      "note": "Scribd SC243.",
+      "flagged": false
+    },
+    {
+      "number": 244,
+      "code": "SC244",
+      "title": "Malvaloca",
+      "author": "Serafín Álvarez Quintero",
+      "note": "Scribd SC244 names Serafín only. Flag: Malvaloca is by the Hermanos Álvarez Quintero (Serafín y Joaquín); Scribd names Serafín only.",
+      "flagged": true
+    },
+    {
+      "number": 245,
+      "code": "SC245",
+      "title": "La expedición de los diez mil",
+      "author": "Jenofonte",
+      "note": "Scribd SC245.",
+      "flagged": false
+    },
+    {
+      "number": 246,
+      "code": "SC246",
+      "title": "Prolegómenos a toda metafísica del porvenir",
+      "author": "Immanuel Kant",
+      "note": "Scribd SC246.",
+      "flagged": false
+    },
+    {
+      "number": 247,
+      "code": "SC247",
+      "title": "Gil Blas de Santillana",
+      "author": "Alain-René Le Sage",
+      "note": "Scribd SC247.",
+      "flagged": false
+    },
+    {
+      "number": 248,
+      "code": "SC248",
+      "title": "Odas",
+      "author": "Píndaro",
+      "note": "Scribd SC248.",
+      "flagged": false
+    },
+    {
+      "number": 249,
+      "code": "SC249",
+      "title": "Otra vez el diablo ; Nuestra Natacha ; Prohibido suicidarse en primavera ; Los árboles mueren de pie",
+      "author": "Alejandro Casona",
+      "note": "Scribd SC249 short title “OTRA VEZ EL DIABLO” only — expanded title from ELEM/MARC. ELEM: no. 249, 1973, pról. Antonio Magaña Esquivel; UAM/UJED MARC same.",
+      "flagged": true
+    },
+    {
+      "number": 250,
+      "code": "SC250",
+      "title": "Desolación",
+      "author": "Gabriela Mistral",
+      "note": "Scribd SC250.",
+      "flagged": false
+    }
+  ]
+}
